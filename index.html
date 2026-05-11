@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus sites favoritos</title>
+    <!-- 
+        Atividade: Desenvolvimento de página web para guardar sites favoritos.
+        Aluna: Elisangela
+        Disciplina: Desenvolvimento de Sistemas - Iniciante
+        Data: 2026
+    -->
+    <style>
+        /* Estilos simples para organização – sem complicações, apenas para deixar os cards organizados */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc; /* fundo suave */
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Título principal do corpo (com o nome da aluna) */
+        .titulo-principal {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 28px;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+            padding-bottom: 8px;
+            width: auto;
+        }
+
+        /* Contêiner que agrupa os cards dos sites */
+        .sites-container {
+            display: flex;
+            flex-wrap: wrap;      /* para responsividade, quebra linha se necessário */
+            justify-content: center;
+            gap: 30px;            /* espaçamento entre os cards */
+            margin-top: 30px;
+        }
+
+        /* Cada card representa um site favorito */
+        .card-site {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 200px;
+            text-align: center;
+            padding: 16px 12px 20px 12px;
+            transition: transform 0.2s;
+        }
+
+        .card-site:hover {
+            transform: scale(1.02); /* pequeno efeito ao passar mouse */
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Nome do site (acima da imagem) - usando h3, mas poderia ser h1 conforme dica,
+           porém para manter semântica e tamanho adequado, usaremos h3 com estilo semelhante */
+        .nome-site {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 12px;
+            color: #1e466e;
+            background-color: #e9f0f9;
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 30px;
+        }
+
+        /* container da imagem: largura fixa e alinhamento */
+        .imagem-container {
+            margin: 10px 0;
+        }
+
+        .imagem-site {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;  /* para não distorcer imagens com proporções diferentes */
+            border-radius: 16px;
+            background-color: #f8f9fa;
+            padding: 6px;
+            border: 1px solid #dee2e6;
+        }
+
+        /* Estilo do link (botão abaixo da imagem) */
+        .link-site {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 8px 12px;
+            background-color: #2c7da0;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .link-site:hover {
+            background-color: #1f5068;
+            text-decoration: underline;
+        }
+
+        /* Rodapé simples apenas para finalizar */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #6c757d;
+            font-size: 0.8rem;
+        }
+
+        /* Ajuste para centralizar o título principal */
+        .header-center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Título do corpo da página: "Meus sites favoritos: Elisangela" -->
+    <div class="header-center">
+        <h1 class="titulo-principal">⭐ Meus sites favoritos: Elisangela ⭐</h1>
+    </div>
+
+    <!-- Container principal com 5 sites favoritos -->
+    <div class="sites-container">
+        
+        <!-- 1. SITE: YouTube -->
+        <div class="card-site">
+            <!-- Nome do site acima da imagem -->
+            <div class="nome-site">YouTube</div>
+            <!-- Imagem do site (youtube.png) da pasta img -->
+            <div class="imagem-container">
+                <img class="imagem-site" src="img/youtube.png" alt="Logo do YouTube">
+            </div>
+            <!-- Link abaixo da imagem, abre em nova aba (target="_blank") por boas práticas -->
+            <a class="link-site" href="https://www.youtube.com/" target="_blank">Acessar YouTube</a>
+        </div>
+
+        <!-- 2. SITE: Instagram -->
+        <div class="card-site">
+            <div class="nome-site">Instagram</div>
+            <div class="imagem-container">
+                <img class="imagem-site" src="img/instagram.jpg" alt="Logo do Instagram">
+            </div>
+            <a class="link-site" href="https://www.instagram.com/" target="_blank">Acessar Instagram</a>
+        </div>
+
+        <!-- 3. SITE: LinkedIn -->
+        <div class="card-site">
+            <div class="nome-site">LinkedIn</div>
+            <div class="imagem-container">
+                <!-- O arquivo da descrição é Linkedin.png (com L maiúsculo? Conforme enunciado: Linkedin.png) -->
+                <img class="imagem-site" src="img/Linkedin.png" alt="Logo do LinkedIn">
+            </div>
+            <a class="link-site" href="https://www.linkedin.com/feed/" target="_blank">Acessar LinkedIn</a>
+        </div>
+
+        <!-- 4. SITE: G1 -->
+        <div class="card-site">
+            <div class="nome-site">G1</div>
+            <div class="imagem-container">
+                <img class="imagem-site" src="img/G1.png" alt="Logo do G1">
+            </div>
+            <a class="link-site" href="https://g1.globo.com/" target="_blank">Acessar G1</a>
+        </div>
+
+        <!-- 5. SITE: AdoroCinema -->
+        <div class="card-site">
+            <div class="nome-site">AdoroCinema</div>
+            <div class="imagem-container">
+                <img class="imagem-site" src="img/adorocinema.png" alt="Logo do AdoroCinema">
+            </div>
+            <a class="link-site" href="https://www.adorocinema.com/" target="_blank">Acessar AdoroCinema</a>
+        </div>
+
+    </div>
+
+    <footer>
+        💻 Página desenvolvida por Elisangela | Sites favoritos 
+    </footer>
+
+    <!-- Comentários sobre o código:
+         - O título da aba (navegador) está dentro da tag <title>.
+         - Usei <h1> para o nome do corpo "Meus sites favoritos: Elisangela", conforme solicitado.
+         - Cada site possui nome (acima da imagem) dentro da div com classe nome-site.
+         - Imagens são carregadas da pasta "img" com os nomes: youtube.png, instagram.jpg, Linkedin.png, G1.png, adorocinema.png.
+         - Abaixo de cada imagem, o link está dentro de <a> com href correto para cada site.
+         - O layout é simples, usando flexbox para alinhar os cards.
+         - Código comentado para fins de aprendizagem (iniciante).
+    -->
+</body>
+</html>
